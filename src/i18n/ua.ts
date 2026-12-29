@@ -96,7 +96,7 @@ export const ua: Dictionary = {
         subtitle: 'Kanban-дошка в реальному часі',
         period: 'Бер 2026',
         role: 'Самостійно · 1-ше місце з 5 курсових',
-        stack: ['React 18', 'TypeScript', 'Redux', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'JWT'],
+        stack: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'JWT'],
         description: [
           'Kanban-дошка, де зміни миттєво бачать усі учасники дошки — через Socket.IO.',
           'Автентифікація JWT + bcrypt, drag and drop, пріоритети, дедлайни, аналітика на Chart.js.',
@@ -106,10 +106,10 @@ export const ua: Dictionary = {
         demo: 'https://react-course-work-mu.vercel.app',
         slug: 'taskflow',
         metaDescription:
-          'Kanban-дошка в реальному часі, зроблена самостійно: React, Redux і Socket.IO. 1-ше місце з 5 курсових проєктів, працює з березня 2026.',
+          'Kanban-дошка в реальному часі, зроблена самостійно: React і Socket.IO. 1-ше місце з 5 курсових проєктів, працює з березня 2026.',
         task: 'Зробити Kanban-дошку просто. Складно — тримати її синхронною для всіх, хто на неї дивиться: перенесена картка чи новий дедлайн мають з’являтися в кожного одразу, а не після оновлення сторінки. Решта курсу розбилася на команди з двох і більше людей; я робив сам, і проєкт посів перше місце з п’яти.',
         responsibilities: [
-          'Зробив увесь стек сам: клієнт на React 18 і Redux поверх API на Node.js та Express.',
+          'Зробив увесь стек сам: клієнт на React поверх API на Node.js та Express.',
           'Реалізував синхронізацію в реальному часі через Socket.IO: зміни на дошці отримують усі підключені клієнти.',
           'Зробив автентифікацію на JWT і bcrypt, а також drag and drop, пріоритети й дедлайни.',
           'Зробив дашборд аналітики на Chart.js.',
@@ -141,7 +141,7 @@ export const ua: Dictionary = {
         meta: 'Тра 2026 · Самостійно',
         stack: 'C# 12 · .NET 8 · WPF · MVVM · LiveCharts · CoinGecko API',
         description:
-          'Десктоп на WPF із суворим MVVM на source generators CommunityToolkit.Mvvm: топ-10 монет, графіки від 1D до 1Y, пошук, конвертер топ-20 валют. CoinGecko REST API через async/await зі спільним HttpClient; теми Dark і Light перемикаються в рантаймі.',
+          'Десктоп на WPF із MVVM на source generators CommunityToolkit.Mvvm: топ-10 монет, графіки від 1D до 1Y, пошук, конвертер топ-20 валют. CoinGecko REST API через async/await зі спільним HttpClient; теми Dark і Light перемикаються в рантаймі.',
         github: 'https://github.com/terekh373/crypto-tracker-wpf'
       },
       {
@@ -169,11 +169,11 @@ export const ua: Dictionary = {
       },
       {
         label: 'Фронтенд',
-        items: ['Angular', 'RxJS', 'React', 'Redux', 'TypeScript', 'JavaScript (ES6)', 'HTML', 'CSS', 'Bootstrap']
+        items: ['Angular', 'RxJS', 'React', 'TypeScript', 'JavaScript (ES6)', 'HTML', 'CSS', 'Bootstrap']
       },
       {
         label: 'Архітектура й тестування',
-        items: ['ООП', 'SOLID', 'Clean Architecture', 'MVVM', 'Repository Pattern', 'Dependency Injection', 'xUnit', 'Moq']
+        items: ['ООП', 'SOLID', 'багатошарова архітектура', 'MVVM', 'Repository Pattern', 'Dependency Injection', 'xUnit', 'Moq']
       },
       {
         label: 'Інструменти й практики',

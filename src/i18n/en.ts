@@ -96,7 +96,7 @@ export const en: Dictionary = {
         subtitle: 'Real-time Kanban board',
         period: 'Mar 2026',
         role: 'Solo · 1st of 5 course projects',
-        stack: ['React 18', 'TypeScript', 'Redux', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'JWT'],
+        stack: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Socket.IO', 'JWT'],
         description: [
           'Kanban board where changes reach every member of the board instantly over Socket.IO.',
           'JWT + bcrypt auth, drag and drop, priorities, deadlines, analytics dashboard on Chart.js.',
@@ -106,10 +106,10 @@ export const en: Dictionary = {
         demo: 'https://react-course-work-mu.vercel.app',
         slug: 'taskflow',
         metaDescription:
-          'A real-time Kanban board built solo: React, Redux and Socket.IO. 1st place of 5 course projects, live since March 2026.',
+          'A real-time Kanban board built solo: React and Socket.IO. 1st place of 5 course projects, live since March 2026.',
         task: 'A Kanban board is easy. Keeping it in sync for everyone looking at it is the real work: a moved card or a new deadline has to show up for every collaborator right away, not after a page refresh. Everyone else on the course split into teams of two or more; I built it alone, and it took first place of five.',
         responsibilities: [
-          'Built the full stack alone: a React 18 and Redux client on a Node.js and Express API.',
+          'Built the full stack alone: a React client on a Node.js and Express API.',
           'Implemented real-time sync over Socket.IO, so board changes go out to every connected client.',
           'Built authentication with JWT and bcrypt, plus drag and drop, priorities and deadlines.',
           'Built the analytics dashboard with Chart.js.',
@@ -141,7 +141,7 @@ export const en: Dictionary = {
         meta: 'May 2026 · Solo',
         stack: 'C# 12 · .NET 8 · WPF · MVVM · LiveCharts · CoinGecko API',
         description:
-          'WPF desktop app with strict MVVM on CommunityToolkit.Mvvm source generators: top 10 coins, 1D to 1Y charts, search, a converter for the top 20 currencies. Calls the CoinGecko REST API with async/await over a shared HttpClient; Dark and Light themes switch at runtime.',
+          'WPF desktop app with MVVM on CommunityToolkit.Mvvm source generators: top 10 coins, 1D to 1Y charts, search, a converter for the top 20 currencies. Calls the CoinGecko REST API with async/await over a shared HttpClient; Dark and Light themes switch at runtime.',
         github: 'https://github.com/terekh373/crypto-tracker-wpf'
       },
       {
@@ -169,11 +169,11 @@ export const en: Dictionary = {
       },
       {
         label: 'Frontend',
-        items: ['Angular', 'RxJS', 'React', 'Redux', 'TypeScript', 'JavaScript (ES6)', 'HTML', 'CSS', 'Bootstrap']
+        items: ['Angular', 'RxJS', 'React', 'TypeScript', 'JavaScript (ES6)', 'HTML', 'CSS', 'Bootstrap']
       },
       {
         label: 'Architecture & Testing',
-        items: ['OOP', 'SOLID', 'Clean Architecture', 'MVVM', 'Repository Pattern', 'Dependency Injection', 'xUnit', 'Moq']
+        items: ['OOP', 'SOLID', 'layered architecture', 'MVVM', 'Repository Pattern', 'Dependency Injection', 'xUnit', 'Moq']
       },
       {
         label: 'Tools & Practices',
